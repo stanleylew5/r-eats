@@ -18,33 +18,40 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
-    "Chicken Noodle Soup": [
-        "Contains Wheat"
-    ],
-    "Cream of Mushroom Soup": [
-        "Contains Milk"
-    ],
-    "Pineapple Wedges": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Sliced Honeydew": [],
-    "Curried Lentils": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Nigerian Cauliflower Suya": [
-        "Contains Peanuts",
+    "New England Clam Chowder": [
+        "Contains Milk",
+        "Contains Fish",
+        "Contains Crustacean Shellfish",
         "Contains Soybeans"
     ],
-    "Nigerian Jollof Quinoa": [
+    "Tomato Bisque Soup": [
+        "Vegetarian",
+        "Gluten Free",
+        "Contains Milk"
+    ],
+    "Cantaloupe Slices": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
     ],
-    "Carne Asada Mexican Pizza": [
+    "Fresh Grapes": [],
+    "Collard Greens": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Kenyan Vegetable Curry (Kuku Paka)": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free",
+        "Contains Tree Nuts"
+    ],
+    "Saffron Basmati Rice & Quinoa": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Cheeseburger Pizza": [
         "Contains Milk",
         "Contains Wheat",
         "Contains Soybeans"
@@ -55,15 +62,13 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
-    "Vegan Veggie Supreme Pizza": [
+    "Vegan Jalape\u00f1o Onion Pizza": [
+        "Vegan",
+        "Vegetarian",
         "Contains Tree Nuts",
         "Contains Wheat"
     ],
-    "Oven Italian Sandwich": [
-        "Contains Milk",
-        "Contains Wheat"
-    ],
-    "Shoestring Fry Skin On": [
+    "Curly Fries": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
@@ -74,52 +79,60 @@
         "Contains Tree Nuts",
         "Contains Wheat"
     ],
-    "Esquite - Mexican Street Corn": [
+    "Wild Planet Tuna Melt": [
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Fish",
+        "Contains Wheat",
+        "Contains Soybeans"
+    ],
+    "Jamaican Brown Chicken Stew": [
+        "Gluten Free",
+        "Contains Tree Nuts",
+        "Contains Soybeans"
+    ],
+    "Jamaican Brown Mindful Chicken Stew": [
         "Vegetarian",
         "Gluten Free",
-        "Contains Milk",
-        "Contains Eggs"
+        "Contains Tree Nuts",
+        "Contains Soybeans"
     ],
-    "Cuban Style Black Beans": [
+    "Jasmine Rice": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
     ],
-    "Kalua Pork": [
+    "Beef Saurbraten": [],
+    "Kartoffelpuffer (Potato Pancake)": [
+        "Contains Milk",
+        "Contains Eggs"
+    ],
+    "Cut Corn": [
+        "Vegan",
+        "Vegetarian",
         "Gluten Free"
     ],
     "Halal Grilled Chicken": [
         "Gluten Free"
     ],
-    "Roasted Brussels Sprouts": [
+    "Zucchini & Yellow Squash": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
     ],
-    "Spicy Sambal Cauliflower": [
+    "Spicy Tofu Sushi Bowl": [
         "Vegan",
         "Vegetarian",
-        "Gluten Free",
+        "Contains Soybeans",
         "Contains Sesame"
     ],
-    "Dragon Sushi Roll": [
+    "Sushi Bowl with Spicy Crab and Shrimp": [
+        "Contains Eggs",
         "Contains Fish",
         "Contains Crustacean Shellfish",
-        "Contains Tree Nuts",
         "Contains Wheat",
         "Contains Soybeans",
         "Contains Sesame"
-    ],
-    "Veggie Sushi Roll": [
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Dulce de Leche Bar": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
     ],
     "Fresh Baked Assorted Cookies": [
         "Contains Milk",
@@ -127,67 +140,78 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
-    "Sugar Free Citrus Jello": [],
-    "Tapioca Pudding": [
-        "Contains Milk"
+    "Lime Jello": [],
+    "Peanut Butter Brownie": [
+        "Vegetarian",
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Peanuts",
+        "Contains Wheat",
+        "Contains Soybeans"
     ],
-    "Vegan Pumpkin Cookies": [
+    "Sugar Free Berry Jello": [],
+    "Vegan Mocha Mousse": [
         "Vegan",
         "Vegetarian",
-        "Contains Wheat"
+        "Contains Milk"
     ],
-    "Nigerian Buka Stew": [
+    "Egg & Cheese Biscuit Sandwich": [
+        "Vegetarian",
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Wheat",
+        "Contains Soybeans"
+    ],
+    "Home Fries": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
     ],
-    "House-made Ranch Potato Chips": [
-        "Contains Milk"
+    "Sausage Patty": [
+        "Gluten Free"
     ],
-    "Philly Chessesteak Slider": [
+    "Vegetarian Sausage": [
+        "Vegetarian",
         "Contains Milk",
+        "Contains Eggs",
         "Contains Wheat",
         "Contains Soybeans"
     ],
-    "Vegeterian Philly Chessesteak Slider": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Chicken and Mushroom Alfredo Pasta": [
-        "Contains Milk",
-        "Contains Wheat"
-    ],
-    "Garlic Breadsticks": [
-        "Vegetarian",
-        "Contains Wheat"
+    "Chicken Birria": [
+        "Gluten Free"
     ],
     "Cilantro Lime Rice": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
     ],
-    "Cochinita Pibil": [
-        "Gluten Free"
-    ],
-    "Peas and Carrots": [
+    "Refried Beans": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
     ],
-    "Steamed Carrots": [
+    "Blackened Tilapia": [
+        "Contains Fish",
+        "Contains Wheat"
+    ],
+    "Roasted Carrots": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
     ],
-    "Red Velvet Cupcakes": [
+    "Roasted Zucchini": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Mini Pumpkin Pie": [
+        "Vegetarian",
         "Contains Milk",
         "Contains Eggs",
         "Contains Wheat",
         "Contains Soybeans"
     ],
-    "Vegan Strawberry Cupcakes": [
+    "Vegan Oatmeal Raisin Cookie": [
         "Vegan",
         "Vegetarian",
         "Contains Wheat"
@@ -257,14 +281,14 @@
         "Vegetarian",
         "Contains Wheat"
     ],
+    "Bacon": [
+        "Gluten Free"
+    ],
     "Just Egg Plant Based Scramble": [
         "Vegan",
         "Vegetarian",
         "Gluten Free",
         "Contains Soybeans"
-    ],
-    "Sausage Patty": [
-        "Gluten Free"
     ],
     "Scrambled  Eggs w/ Cheese": [
         "Vegetarian",
@@ -283,11 +307,6 @@
         "Gluten Free",
         "Contains Soybeans"
     ],
-    "Tater Tots": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
     "Turkey Sausage Patty": [
         "Gluten Free",
         "Contains Soybeans"
@@ -298,355 +317,13 @@
         "Gluten Free",
         "Contains Soybeans"
     ],
-    "Banana Pancakes": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Assorted Bagels": [
-        "Contains Wheat"
-    ],
-    "Banana Walnut Loaf Cake": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Tree Nuts",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Butter Croissant": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Wheat"
-    ],
-    "Vegan Blueberry Muffin": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Egg Salad": [
-        "Vegetarian",
-        "Gluten Free",
-        "Contains Eggs"
-    ],
-    "Peanut Thai Tofu Wrap": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Peanuts",
-        "Contains Wheat",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Spanish Tapas Deli Toppings": [
-        "Gluten Free",
-        "Contains Milk",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Spicy Edamame Salad": [
-        "Contains Wheat",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Brown Rice": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Jasmine Rice": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Kenyan Chicken Curry (Kuku Paka)": [
-        "Contains Tree Nuts"
-    ],
-    "Kenyan Tofu Curry": [
-        "Contains Tree Nuts",
-        "Contains Soybeans"
-    ],
-    "BBQ Ranch Chicken Flat Bread Pizza": [
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat"
-    ],
-    "BBQ Ranch Soy Chicken Flat Bread Pizza": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Vegan Cheese Pizza": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Tree Nuts",
-        "Contains Wheat"
-    ],
-    "Rasta Pasta": [
-        "Contains Tree Nuts",
-        "Contains Wheat"
-    ],
-    "Roasted Zucchini": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Halal Beef Picadillo Burrito": [
-        "Contains Wheat"
-    ],
-    "Refried Beans": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Roasted Vegetables": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Salsa Bar": [
-        "Vegetarian",
-        "Gluten Free",
-        "Contains Milk"
-    ],
-    "Hot Brownie": [
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Black Eyed Peas": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Maple Sweet Potatoes": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Haitian Pickled Cabbage (Pikliz)": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Harissa": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Mango Salsa": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Spicy Zhug Green Herb Sauce": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Shanghai Shrimp Udon": [
-        "Contains Crustacean Shellfish",
-        "Contains Wheat",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Shanghai Vegetable Udon": [
-        "Contains Wheat",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Chicken Taquitos": [
-        "Contains Milk",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Guacamole": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Shoestring Fries": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Ginger Coconut Jasmine Rice": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free",
-        "Contains Tree Nuts"
-    ],
-    "Huli Huli Chicken": [
-        "Contains Wheat",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "New England Clam Chowder": [
-        "Contains Milk",
-        "Contains Fish",
-        "Contains Crustacean Shellfish",
-        "Contains Soybeans"
-    ],
-    "Tomato Bisque Soup": [
-        "Vegetarian",
-        "Gluten Free",
-        "Contains Milk"
-    ],
-    "Cantaloupe Slices": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Fresh Grapes": [],
-    "Collard Greens": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Kenyan Vegetable Curry (Kuku Paka)": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free",
-        "Contains Tree Nuts"
-    ],
-    "Saffron Basmati Rice & Quinoa": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Cheeseburger Pizza": [
-        "Contains Milk",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Vegan Jalape\u00f1o Onion Pizza": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Tree Nuts",
-        "Contains Wheat"
-    ],
-    "Curly Fries": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Wild Planet Tuna Melt": [
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Fish",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Jamaican Brown Chicken Stew": [
-        "Gluten Free",
-        "Contains Tree Nuts",
-        "Contains Soybeans"
-    ],
-    "Jamaican Brown Mindful Chicken Stew": [
-        "Vegetarian",
-        "Gluten Free",
-        "Contains Tree Nuts",
-        "Contains Soybeans"
-    ],
-    "Beef Saurbraten": [],
-    "Kartoffelpuffer (Potato Pancake)": [
-        "Contains Milk",
-        "Contains Eggs"
-    ],
-    "Cut Corn": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Zucchini & Yellow Squash": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Spicy Tofu Sushi Bowl": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Sushi Bowl with Spicy Crab and Shrimp": [
-        "Contains Eggs",
-        "Contains Fish",
-        "Contains Crustacean Shellfish",
-        "Contains Wheat",
-        "Contains Soybeans",
-        "Contains Sesame"
-    ],
-    "Lime Jello": [],
-    "Peanut Butter Brownie": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Peanuts",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Sugar Free Berry Jello": [],
-    "Vegan Mocha Mousse": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Milk"
-    ],
-    "Egg & Cheese Biscuit Sandwich": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Home Fries": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Vegetarian Sausage": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Chicken Birria": [
-        "Gluten Free"
-    ],
-    "Blackened Tilapia": [
-        "Contains Fish",
-        "Contains Wheat"
-    ],
-    "Roasted Carrots": [
-        "Vegan",
-        "Vegetarian",
-        "Gluten Free"
-    ],
-    "Mini Pumpkin Pie": [
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
-    ],
-    "Vegan Oatmeal Raisin Cookie": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Wheat"
-    ],
-    "Bacon": [
-        "Gluten Free"
-    ],
     "Breakfast Burritos": [
         "Vegetarian",
         "Contains Milk",
         "Contains Eggs",
+        "Contains Wheat"
+    ],
+    "Assorted Bagels": [
         "Contains Wheat"
     ],
     "Chocolate Croissant": [
@@ -668,6 +345,36 @@
         "Vegetarian",
         "Contains Wheat"
     ],
+    "Egg Salad": [
+        "Vegetarian",
+        "Gluten Free",
+        "Contains Eggs"
+    ],
+    "Peanut Thai Tofu Wrap": [
+        "Vegan",
+        "Vegetarian",
+        "Contains Peanuts",
+        "Contains Wheat",
+        "Contains Soybeans",
+        "Contains Sesame"
+    ],
+    "Pineapple Wedges": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Sliced Honeydew": [],
+    "Spanish Tapas Deli Toppings": [
+        "Gluten Free",
+        "Contains Milk",
+        "Contains Soybeans",
+        "Contains Sesame"
+    ],
+    "Spicy Edamame Salad": [
+        "Contains Wheat",
+        "Contains Soybeans",
+        "Contains Sesame"
+    ],
     "Halal Plum Chicken Lettuce Wraps": [
         "Contains Wheat",
         "Contains Soybeans",
@@ -683,6 +390,12 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
+    "Vegan Veggie Supreme Pizza": [
+        "Vegan",
+        "Vegetarian",
+        "Contains Tree Nuts",
+        "Contains Wheat"
+    ],
     "Vegetarian Supreme Pizza": [
         "Vegetarian",
         "Contains Milk",
@@ -695,6 +408,16 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
+    "Shoestring Fries": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Steamed Carrots": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
     "BBQ Pork Baked Beans": [],
     "Green Beans": [
         "Vegan",
@@ -704,16 +427,52 @@
     "Tango BBQ Chicken Thighs": [
         "Gluten Free"
     ],
-    "Bread Pudding": [
+    "Blueberry Crisp": [
         "Contains Milk",
-        "Contains Eggs",
         "Contains Wheat"
+    ],
+    "Vegan Chocolate Chip Cookie": [
+        "Vegan",
+        "Vegetarian",
+        "Contains Milk",
+        "Contains Wheat"
+    ],
+    "Haitian Pickled Cabbage (Pikliz)": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Harissa": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Mango Salsa": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Spicy Zhug Green Herb Sauce": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Brown Rice": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
     ],
     "South African Chicken Bunny Chow": [
         "Contains Wheat"
     ],
     "Bbq Thai Chicken": [
         "Contains Milk",
+        "Contains Wheat"
+    ],
+    "Vegan Cheese Pizza": [
+        "Vegan",
+        "Vegetarian",
+        "Contains Tree Nuts",
         "Contains Wheat"
     ],
     "Veggie Supreme Pizza": [
@@ -736,6 +495,18 @@
         "Contains Fish",
         "Contains Wheat"
     ],
+    "Roasted Vegetables": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Vanilla Cake": [
+        "Vegetarian",
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Wheat",
+        "Contains Soybeans"
+    ],
     "Turkey & Cheese Wrap": [
         "Contains Milk",
         "Contains Wheat"
@@ -743,10 +514,16 @@
     "Chicken Congee": [
         "Gluten Free"
     ],
+    "Chicken Noodle Soup": [
+        "Contains Wheat"
+    ],
     "Congee Toppings Bar": [
         "Contains Wheat",
         "Contains Soybeans",
         "Contains Sesame"
+    ],
+    "Cream of Mushroom Soup": [
+        "Contains Milk"
     ],
     "Falafel": [
         "Vegan",
@@ -779,6 +556,11 @@
         "Vegetarian",
         "Contains Wheat",
         "Contains Soybeans"
+    ],
+    "Tater Tots": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
     ],
     "Portuguese Fish Stew": [
         "Contains Crustacean Shellfish"
@@ -1027,10 +809,31 @@
         "Vegetarian",
         "Gluten Free"
     ],
+    "Dulce de Leche Bar": [
+        "Vegetarian",
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Wheat",
+        "Contains Soybeans"
+    ],
+    "Sugar Free Citrus Jello": [],
+    "Tapioca Pudding": [
+        "Contains Milk"
+    ],
+    "Vegan Pumpkin Cookies": [
+        "Vegan",
+        "Vegetarian",
+        "Contains Wheat"
+    ],
     "Cheese Quesadilla": [
         "Vegetarian",
         "Contains Milk",
         "Contains Wheat"
+    ],
+    "Shoestring Fry Skin On": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
     ],
     "Basmati Rice": [
         "Vegan",
@@ -1064,6 +867,17 @@
         "Vegan",
         "Vegetarian",
         "Gluten Free"
+    ],
+    "Red Velvet Cupcakes": [
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Wheat",
+        "Contains Soybeans"
+    ],
+    "Vegan Strawberry Cupcakes": [
+        "Vegan",
+        "Vegetarian",
+        "Contains Wheat"
     ],
     "Bacon Jalape\u00f1o Cheddar Quiche": [
         "Contains Milk",
@@ -1134,6 +948,9 @@
         "Vegetarian",
         "Gluten Free"
     ],
+    "Kalua Pork": [
+        "Gluten Free"
+    ],
     "Blueberry Oat Crumble Bar": [
         "Contains Milk",
         "Contains Eggs",
@@ -1148,6 +965,11 @@
         "Vegetarian",
         "Gluten Free",
         "Contains Soybeans"
+    ],
+    "Maple Sweet Potatoes": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
     ],
     "Rice Stick Noodles": [
         "Vegan",
@@ -1229,12 +1051,15 @@
     "Halal Beef Chili": [
         "Contains Wheat"
     ],
-    "Vanilla Cake": [
+    "Peas and Carrots": [
+        "Vegan",
         "Vegetarian",
-        "Contains Milk",
-        "Contains Eggs",
-        "Contains Wheat",
-        "Contains Soybeans"
+        "Gluten Free"
+    ],
+    "Roasted Brussels Sprouts": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
     ],
     "Fig Spread": [
         "Vegan",
@@ -1488,12 +1313,6 @@
         "Gluten Free",
         "Contains Milk"
     ],
-    "Vegan Chocolate Chip Cookie": [
-        "Vegan",
-        "Vegetarian",
-        "Contains Milk",
-        "Contains Wheat"
-    ],
     "Jalape\u00f1o Slices": [
         "Vegan",
         "Vegetarian",
@@ -1543,10 +1362,25 @@
         "Contains Soybeans",
         "Contains Sesame"
     ],
+    "Chicken Taquitos": [
+        "Contains Milk",
+        "Contains Wheat",
+        "Contains Soybeans"
+    ],
     "Ensenada Beans": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
+    ],
+    "Guacamole": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Salsa Bar": [
+        "Vegetarian",
+        "Gluten Free",
+        "Contains Milk"
     ],
     "Carrots and Corn": [
         "Vegan",
@@ -1565,6 +1399,11 @@
         "Contains Soybeans"
     ],
     "Cuban Mojo Sauce": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten Free"
+    ],
+    "Cuban Style Black Beans": [
         "Vegan",
         "Vegetarian",
         "Gluten Free"
@@ -1623,6 +1462,9 @@
     ],
     "Boneless Buffalo Chicken Wings": [
         "Contains Wheat"
+    ],
+    "House-made Ranch Potato Chips": [
+        "Contains Milk"
     ],
     "Vegan Nuggets": [
         "Vegan",
@@ -1746,9 +1588,11 @@
     "Mojo Criollo Rotisserie Halal Chicken": [
         "Gluten Free"
     ],
-    "Blueberry Crisp": [
-        "Contains Milk",
-        "Contains Wheat"
+    "Esquite - Mexican Street Corn": [
+        "Vegetarian",
+        "Gluten Free",
+        "Contains Tree Nuts",
+        "Contains Soybeans"
     ],
     "Beef Pho Bo": [
         "Contains Fish",
@@ -1852,6 +1696,9 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
+    "Halal Beef Picadillo Burrito": [
+        "Contains Wheat"
+    ],
     "Tres Leches": [
         "Contains Milk",
         "Contains Eggs",
@@ -1885,6 +1732,11 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
+    "Butter Croissant": [
+        "Vegetarian",
+        "Contains Milk",
+        "Contains Wheat"
+    ],
     "Old Fashioned Coffee Cake": [
         "Vegetarian",
         "Contains Milk",
@@ -1915,6 +1767,12 @@
         "Vegetarian",
         "Gluten Free",
         "Contains Milk"
+    ],
+    "Hot Brownie": [
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Wheat",
+        "Contains Soybeans"
     ],
     "Chimichurri sauce": [
         "Vegan",
@@ -2001,6 +1859,10 @@
         "Contains Wheat",
         "Contains Soybeans"
     ],
+    "Garlic Breadsticks": [
+        "Vegetarian",
+        "Contains Wheat"
+    ],
     "Jalape\u00f1o Mac & Cheese": [
         "Vegetarian",
         "Contains Milk",
@@ -2067,12 +1929,21 @@
     "Chicken Nuggets": [
         "Contains Wheat"
     ],
+    "Bread Pudding": [
+        "Contains Milk",
+        "Contains Eggs",
+        "Contains Wheat"
+    ],
     "Fried Rice (Vegan)": [
         "Vegan",
         "Vegetarian",
         "Gluten Free",
         "Contains Soybeans",
         "Contains Sesame"
+    ],
+    "Chicken and Mushroom Alfredo Pasta": [
+        "Contains Milk",
+        "Contains Wheat"
     ],
     "Garlic French Bread": [
         "Vegetarian",
