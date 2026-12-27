@@ -8,6 +8,7 @@ import Menu from "./menu";
 import Cookies from "js-cookie";
 import Link from "next/link";
 import { useRouter, useParams } from "next/navigation";
+import { RotateCcw } from "lucide-react";
 
 type MealType = "breakfast" | "lunch" | "dinner";
 type DiningHall = "glasgow" | "lothian";
@@ -78,6 +79,8 @@ const Selector = () => {
   const [diningHall, setDiningHall] = useState<DiningHall>(initialDiningHall);
   const [showDietary, setShowDietary] = useState<boolean>(true);
   const [hydrated, setHydrated] = useState(false);
+  const [hasCustomStationOrder, setHasCustomStationOrder] = useState(false);
+  const [stationOrderResetKey, setStationOrderResetKey] = useState(0);
 
   const goPrev = () => {
     const prevDate = subDays(selectedDate, 1);
@@ -102,6 +105,15 @@ const Selector = () => {
   }, []);
 
   useEffect(() => {
+    setHasCustomStationOrder(
+      Boolean(
+        Cookies.get(`menuStationOrder_${diningHall}`) ||
+          Cookies.get(`preferredMenuStation_${diningHall}`),
+      ),
+    );
+  }, [diningHall]);
+
+  useEffect(() => {
     if (hydrated)
       Cookies.set("showDietary", String(showDietary), { expires: 365 });
   }, [showDietary, hydrated]);
@@ -113,6 +125,13 @@ const Selector = () => {
       );
     }
   }, [diningHall, meal, selectedDate, hydrated, router]);
+
+  const resetStationOrder = () => {
+    Cookies.remove(`menuStationOrder_${diningHall}`);
+    Cookies.remove(`preferredMenuStation_${diningHall}`);
+    setHasCustomStationOrder(false);
+    setStationOrderResetKey((key) => key + 1);
+  };
 
   if (!hydrated) {
     return (
@@ -204,6 +223,17 @@ const Selector = () => {
             checked={showDietary}
             onCheckedChange={setShowDietary}
           />
+          {hasCustomStationOrder && (
+            <button
+              type="button"
+              onClick={resetStationOrder}
+              aria-label={`Reset ${diningHall} menu order`}
+              title="Reset menu station order"
+              className="rounded-md p-1 hover:bg-white hover:shadow-sm"
+            >
+              <RotateCcw className="h-4 w-4" aria-hidden="true" />
+            </button>
+          )}
         </div>
       </div>
 
@@ -212,6 +242,8 @@ const Selector = () => {
         diningHall={diningHall}
         selectedDate={selectedDate}
         showDietary={showDietary}
+        stationOrderResetKey={stationOrderResetKey}
+        onStationOrderChange={setHasCustomStationOrder}
       />
     </div>
   );
