@@ -22,14 +22,14 @@ def fetch_menu(location_num, location_name, date):
     response = requests.get(url)
 
     if response.status_code != 200:
-        print(f"❌ Error: {response.status_code} - Failed to fetch {url}")
+        print(f"ERROR: {response.status_code} - Failed to fetch {url}")
         return None
-    print(f"✅ Successfully accessed {url}")
+    print(f"SUCCESS: Successfully accessed {url}")
 
     soup = BeautifulSoup(response.text, "html.parser")
 
     if not soup.find("div", class_="shortmenucats"):
-        print(f"⚠️ Warning: No menu found for {location_name} on {date}")
+        print(f"WARNING: No menu found for {location_name} on {date}")
         return None
 
     columns = soup.find_all("td", class_="shortmenuMealCell")
@@ -54,11 +54,9 @@ def fetch_menu(location_num, location_name, date):
                 food_name_div = wrapper.find("div", class_="shortmenurecipes")
                 if not food_name_div:
                     continue
-                food_item = food_name_div.find("a")
-                if not food_item:
-                    continue
-                food_name = food_item.text.strip()
-                nutrition_href = food_item.get("href", "").strip()
+                food_item = food_name_div.find("a") or wrapper.find_parent("a")
+                food_name = food_name_div.get_text(strip=True)
+                nutrition_href = food_item.get("href", "").strip() if food_item else ""
                 nutrition = BASE_NUTRITION_URL + nutrition_href if nutrition_href else ""
                 # Get dietary icons
                 dietary_options = []
